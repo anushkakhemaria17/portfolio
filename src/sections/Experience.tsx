@@ -11,7 +11,9 @@ export function Experience() {
                     viewport={{ once: true }}
                     className="mb-12"
                 >
-                    <h2 className="text-3xl font-bold font-heading mb-4 text-foreground">Work Experience</h2>
+                    <h2 className="text-3xl font-bold font-heading mb-4 text-foreground">
+                        Work Experience
+                    </h2>
                     <div className="w-16 h-1 bg-primary rounded-full" />
                 </motion.div>
 
@@ -28,16 +30,26 @@ export function Experience() {
 
                         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4">
                             <div>
-                                <h3 className="text-xl font-bold text-foreground">Software Developer</h3>
+                                <h3 className="text-xl font-bold text-foreground">
+                                    Software Developer
+                                </h3>
                                 <div className="flex items-center text-muted-foreground mt-1">
                                     <Briefcase className="w-4 h-4 mr-2" />
-                                    <span className="font-medium text-primary">MDP Infra Pvt. Ltd.</span>
+                                    <span className="font-medium text-primary">
+                                        MDP Infra Pvt. Ltd.
+                                    </span>
                                 </div>
+                                <p className="text-sm text-muted-foreground mt-1">
+                                    Client: <span className="font-medium text-foreground">
+                                        MPEB (Madhya Pradesh Electricity Board)
+                                    </span>
+                                </p>
                             </div>
+
                             <div className="mt-2 sm:mt-0 flex flex-col sm:items-end text-sm text-muted-foreground">
                                 <div className="flex items-center">
                                     <Calendar className="w-4 h-4 mr-2" />
-                                    <span>2023 - Present</span>
+                                    <span>2025 – Present</span>
                                 </div>
                                 <div className="flex items-center mt-1">
                                     <MapPin className="w-4 h-4 mr-2" />
@@ -49,19 +61,66 @@ export function Experience() {
                         <ul className="space-y-3 text-muted-foreground max-w-2xl">
                             <li className="flex items-start">
                                 <span className="mr-2 mt-1.5 w-1.5 h-1.5 bg-primary/60 rounded-full flex-shrink-0" />
-                                <span>Built and optimized <strong className="text-foreground font-medium">10+ Django backend modules</strong>, enhancing system modularity and maintainability.</span>
+                                <span>
+                                    Worked on multiple projects for the{" "}
+                                    <strong className="text-foreground font-medium">
+                                        MPEB electricity management system
+                                    </strong>, contributing across backend and application layers.
+                                </span>
                             </li>
+
                             <li className="flex items-start">
                                 <span className="mr-2 mt-1.5 w-1.5 h-1.5 bg-primary/60 rounded-full flex-shrink-0" />
-                                <span>Reduced API response times by <strong className="text-foreground font-medium">~30%</strong> through efficient query optimization and caching strategies.</span>
+                                <span>
+                                    Designed, developed, and optimized{" "}
+                                    <strong className="text-foreground font-medium">
+                                        REST APIs using Django
+                                    </strong>, handling core business logic and data workflows.
+                                </span>
                             </li>
+
                             <li className="flex items-start">
                                 <span className="mr-2 mt-1.5 w-1.5 h-1.5 bg-primary/60 rounded-full flex-shrink-0" />
-                                <span>Implemented secure <strong className="text-foreground font-medium">JWT-based authentication</strong> ensuring robust data protection and user session management.</span>
+                                <span>
+                                    Improved API performance by{" "}
+                                    <strong className="text-foreground font-medium">
+                                        ~30%
+                                    </strong>{" "}
+                                    through query optimization and backend refactoring.
+                                </span>
                             </li>
+
                             <li className="flex items-start">
                                 <span className="mr-2 mt-1.5 w-1.5 h-1.5 bg-primary/60 rounded-full flex-shrink-0" />
-                                <span>Collaborated within a cross-functional team to translate complex business requirements into deliverable, production-ready features.</span>
+                                <span>
+                                    Implemented secure{" "}
+                                    <strong className="text-foreground font-medium">
+                                        JWT-based authentication
+                                    </strong>{" "}
+                                    and role-based access control.
+                                </span>
+                            </li>
+
+                            <li className="flex items-start">
+                                <span className="mr-2 mt-1.5 w-1.5 h-1.5 bg-primary/60 rounded-full flex-shrink-0" />
+                                <span>
+                                    Contributed to selected{" "}
+                                    <strong className="text-foreground font-medium">
+                                        frontend components
+                                    </strong>{" "}
+                                    to ensure smooth API integration and end-to-end functionality.
+                                </span>
+                            </li>
+
+                            <li className="flex items-start">
+                                <span className="mr-2 mt-1.5 w-1.5 h-1.5 bg-primary/60 rounded-full flex-shrink-0" />
+                                <span>
+                                    Actively participated in{" "}
+                                    <strong className="text-foreground font-medium">
+                                        requirement gathering, testing, debugging,
+                                        and multiple SDLC phases
+                                    </strong>, working closely with cross-functional teams.
+                                </span>
                             </li>
                         </ul>
                     </motion.div>
